@@ -15,6 +15,7 @@ CRYPTO = {
     'XRP': 'ripple', 'RIPPLE': 'ripple',
     'XMR': 'monero', 'MONERO': 'monero',
     'LTC': 'litecoin', 'LITECOIN': 'litecoin',
+    'XNO': 'nano',
 }
 POLL_INTERVAL = 30
 

@@ -12,6 +12,7 @@ python check_price.py <symbol> <mode> <target> <wav>
 ```
 python check_price.py btc above 100000 alert.wav
 python check_price.py eth below 3000 alert.wav
+python check_price.py xno above 1 alert.wav
 ```
 
 ### Volatility (crypto only)
