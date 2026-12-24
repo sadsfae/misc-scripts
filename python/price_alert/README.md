@@ -2,6 +2,8 @@
 
 Monitors crypto/stock prices and plays an alert sound when target is reached.
 
+For ongoing crypto and stock price and volatility tracking, see [goldteeth](https://github.com/sadsfae/goldteeth).
+
 ## Usage
 
 ```
